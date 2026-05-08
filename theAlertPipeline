@@ -1,0 +1,33 @@
+The Alert Pipeline
+
+1. What is this alert?
+
+  Source (EDR,SIEM,FIREWALL,EMAIL,ETC.0
+  Detection Logic (RULE?,BEHAVIOR?,SIGNATURE)
+  Severity
+
+2. What is happening? (Context building)
+ 
+  Host Involved
+  User Involved
+  Process / Command line
+  Time Window
+  Networking Connections
+
+3. Is this malicious,benign, or unknown?
+
+  Known good? -- Close
+  Clearly bad? -- Escalate/Respond
+  Not Sure? -- Enrich/Investigate
+
+4. Scope it
+
+  Is it isolated or spreading?
+  One host vs multiple
+  Same hash / process elsewhere?
+
+5. Decide and Document
+
+  False positive / benign
+  Suspicious (Needs escalation)
+  Confirmed Incident
